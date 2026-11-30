@@ -9,8 +9,8 @@
   "d3138bb628bd11d5",
   "fffde4602a1f8167"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
