@@ -1,7 +1,9 @@
 {
  "kid": "7bfdaf03",
  "date": "2026-11-30",
- "seen": [],
+ "seen": [
+  "d3138bb628bd11d5"
+ ],
  "error": null,
  "error_count": 0,
  "error_notified": false,
