@@ -71,8 +71,8 @@
   "fec2e1584e01ce51",
   "ffcb1f0ba03d2c0d"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
