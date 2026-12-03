@@ -141,7 +141,7 @@
   "fe9bbca3afc2fe90"
  ],
  "error": "HTTP 401",
- "error_count": 1,
+ "error_count": 2,
  "error_notified": false,
  "oi": true
 }
