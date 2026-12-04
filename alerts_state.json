@@ -8,8 +8,8 @@
   "adfde888c507cbdb",
   "be31b9e8bd5f2262"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
