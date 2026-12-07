@@ -181,8 +181,8 @@
   "ff973f433c9912ca",
   "ffa3f86e098b28a5"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
