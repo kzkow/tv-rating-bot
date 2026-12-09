@@ -55,8 +55,8 @@
   "f9d592facee360c6",
   "fc056d6ada81ed46"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
