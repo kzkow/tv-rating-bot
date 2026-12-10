@@ -68,8 +68,8 @@
   "f64916f9dc110859",
   "feeee53d766ef133"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
