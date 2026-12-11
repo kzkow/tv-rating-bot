@@ -1,7 +1,13 @@
 {
  "kid": "7bfdaf03",
  "date": "2026-12-11",
- "seen": [],
+ "seen": [
+  "25f59952f9a1c4c3",
+  "3dd4a5eaefce4e7e",
+  "759cb6cf9ab68113",
+  "86f8ce7e08169bc6",
+  "f5975b6e330118c8"
+ ],
  "error": null,
  "error_count": 0,
  "error_notified": false,
