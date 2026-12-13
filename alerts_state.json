@@ -6,8 +6,8 @@
   "2fc98de4d85328fc",
   "5c0f7059043dac50"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
