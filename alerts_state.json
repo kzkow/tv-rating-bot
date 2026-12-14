@@ -5,8 +5,8 @@
   "1e68ddb3846a1334",
   "bcbac0095c9e5c13"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
