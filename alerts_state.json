@@ -78,8 +78,8 @@
   "fbea9da3ede7d295",
   "fe11171984f6418e"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
