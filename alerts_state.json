@@ -2,6 +2,7 @@
  "kid": "7bfdaf03",
  "date": "2026-12-15",
  "seen": [
+  "05d0480dfe225d73",
   "0a9e9f2e345afaa5",
   "0e07e33b45629523",
   "19b058e34c8d9117",
@@ -63,8 +64,8 @@
   "fc5063dead07228d",
   "fda29936c57afcd1"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
