@@ -4,8 +4,8 @@
  "seen": [
   "212a5f1516d6bb42"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
