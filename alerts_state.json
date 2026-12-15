@@ -66,8 +66,8 @@
   "fc5063dead07228d",
   "fda29936c57afcd1"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
