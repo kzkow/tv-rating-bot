@@ -54,8 +54,8 @@
   "f44535f4ecb9461f",
   "fda29936c57afcd1"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
