@@ -188,8 +188,8 @@
   "fe33721863840a18",
   "ff4f802e8a9417e3"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
