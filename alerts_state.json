@@ -20,8 +20,8 @@
   "e52072346d001377",
   "eb85539047ed5d26"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
