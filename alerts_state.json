@@ -279,7 +279,7 @@
   "fe090ecd77e0aa4c"
  ],
  "error": "timeout",
- "error_count": 1,
+ "error_count": 2,
  "error_notified": false,
  "oi": true
 }
