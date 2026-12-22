@@ -210,8 +210,8 @@
   "fdb21aa892c97ad6",
   "fe38aebe1404e8af"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
