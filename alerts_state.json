@@ -51,8 +51,8 @@
   "fba839fbe667122f",
   "fddd7eeb7b2eadbd"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
