@@ -8,8 +8,8 @@
   "9dc19b7e810c7180",
   "c59194ba374057be"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
