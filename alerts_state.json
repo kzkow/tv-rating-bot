@@ -24,8 +24,8 @@
   "e4ed2ab840492c9b",
   "ebb595e08647a65e"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
