@@ -11,8 +11,8 @@
   "c1edc1d15b241bac",
   "e4ed2ab840492c9b"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
