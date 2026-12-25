@@ -38,8 +38,8 @@
   "f17d0d37108a27fe",
   "f49731f2277a5118"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
