@@ -23,8 +23,8 @@
   "e7484cb10660cbe4",
   "e9b59b379ce853f3"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
