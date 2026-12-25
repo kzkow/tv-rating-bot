@@ -6,8 +6,8 @@
   "530ea38eb9cb75b5",
   "6e77b744c951972c"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
