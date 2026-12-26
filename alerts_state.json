@@ -5,8 +5,8 @@
   "2cdd25d81e3e5e47",
   "8427259ea31a0324"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": "сеть",
+ "error_count": 2,
  "error_notified": false,
  "oi": true
 }
