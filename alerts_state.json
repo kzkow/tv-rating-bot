@@ -6,8 +6,8 @@
   "92c41eabbee27aa5",
   "f499db97a798efb8"
  ],
- "error": "HTTP 502",
- "error_count": 1,
+ "error": "сеть",
+ "error_count": 2,
  "error_notified": false,
  "oi": true
 }
