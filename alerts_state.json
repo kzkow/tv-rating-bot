@@ -6,8 +6,8 @@
   "92c41eabbee27aa5",
   "f499db97a798efb8"
  ],
- "error": "сеть",
- "error_count": 2,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
