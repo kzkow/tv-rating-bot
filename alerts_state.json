@@ -7,8 +7,8 @@
   "d58a3fd48cb1bee0",
   "f5f107317e0f4329"
  ],
- "error": "timeout",
- "error_count": 1,
+ "error": null,
+ "error_count": 0,
  "error_notified": false,
  "oi": true
 }
