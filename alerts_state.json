@@ -17,8 +17,8 @@
   "ed312851b402ea7c",
   "f5f62c8398acc6b7"
  ],
- "error": null,
- "error_count": 0,
+ "error": "timeout",
+ "error_count": 1,
  "error_notified": false,
  "oi": true
 }
