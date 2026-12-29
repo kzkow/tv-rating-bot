@@ -74,8 +74,8 @@
   "fb9d603a90ef13bc",
   "fffcc4158df36026"
  ],
- "error": "timeout",
- "error_count": 3,
- "error_notified": true,
+ "error": null,
+ "error_count": 0,
+ "error_notified": false,
  "oi": true
 }
