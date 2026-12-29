@@ -75,7 +75,7 @@
   "fffcc4158df36026"
  ],
  "error": "timeout",
- "error_count": 2,
- "error_notified": false,
+ "error_count": 3,
+ "error_notified": true,
  "oi": true
 }
